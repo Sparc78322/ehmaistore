@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ех, Майсторе — Вентилируеми фасади и дограма (Пловдив & Пазарджик)</title>
+  <meta name="description" content="Вентилируеми фасади (еталбонд), алуминиева и PVC дограма с професионален RAL монтаж. Проектиране, изработка и монтаж. Безплатен оглед и оферта." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="Ех, Майсторе — Фасади и дограма" />
+  <meta property="og:description" content="Вентилируеми фасади (еталбонд), алуминиева/PVC дограма, RAL монтаж. Пример: фасадата на стадион „Ботев“." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/gallery_1.jpg" />
+  <meta property="og:url" content="https://ehmaistore.example.com/" />
+  <link rel="preload" as="image" href="assets/logo.svg">
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Ех, Майсторе",
+    "image":"https://ehmaistore.example.com/assets/img/gallery_1.jpg",
+    "url":"https://ehmaistore.example.com/",
+    "telephone":"+359 88 888 8888",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"ул. Симон Налбант 46",
+      "addressLocality":"Пещера",
+      "postalCode":"4550",
+      "addressCountry":"BG"
+    },
+    "areaServed":["Пловдив","Пазарджик","Пещера","Пловдивска област","Южен Централен"],
+    "priceRange":"$$",
+    "openingHours":"Mo-Fr 08:00-18:00",
+    "sameAs":["https://ava66.eu"]
+  }
+  </script>
+<style>
+/* === v5 additive fixes – не пипаме съществуващия дизайн === */
+:root { --eh-accent:#00a884; }
+/* Скриваме "празните кръгчета" по слайдери (slick/swiper/glide) */
+.slick-dots, .swiper-pagination, .glide__bullets, .tns-nav, .splide__pagination { display:none !important; }
+/* Before/After – ако липсва стил, осигуряваме базов */
+.before-after { position:relative; max-width:1200px; margin:40px auto; overflow:hidden; border-radius:8px; }
+.before-after img { display:block; width:100%; height:auto; }
+.before-after .ba-top { position:absolute; inset:0; overflow:hidden; }
+.before-after .ba-top img { width:calc(100% + 1px); } /* за да няма 1px процеп */
+.before-after input[type="range"].ba-slider { position:absolute; left:0; right:0; bottom:10px; width:100%; -webkit-appearance:none; appearance:none; background:transparent;}
+.before-after .ba-handle { position:absolute; top:0; bottom:0; width:2px; background:#fff; box-shadow:0 0 0 2px rgba(0,0,0,.2); pointer-events:none; }
+[data-theme="dark"] body, [data-theme="dark"] .page { background:#0c0f14; color:#f1f5f9; }
+[data-theme="dark"] header, [data-theme="dark"] .card { background:#111827; color:#e5e7eb; }
+.theme-toggle { cursor:pointer; border:none; background:transparent; font-size:20px; line-height:1; }
+.gallery-grid { column-count:1; column-gap:14px; }
+.gallery-grid figure { break-inside:avoid-column; margin:0 0 14px; border-radius:10px; overflow:hidden; box-shadow:0 4px 18px rgba(0,0,0,.08); }
+.gallery-grid img { width:100%; height:auto; display:block; }
+@media (min-width:640px){ .gallery-grid{ column-count:2; } }
+@media (min-width:1024px){ .gallery-grid{ column-count:3; } }
+@media (min-width:1400px){ .gallery-grid{ column-count:4; } }
+.badge-free { display:inline-block; font-size:.75rem; padding:.25rem .5rem; border-radius:999px; background:#22c55e; color:#fff; margin-left:.5rem; }
+.chat-buttons{ display:flex; flex-wrap:wrap; gap:10px; margin-top:10px;}
+.chat-buttons a{ padding:.6rem .9rem; border-radius:10px; text-decoration:none; font-weight:600; display:inline-flex; align-items:center; gap:.5rem; }
+.chat-wapp{ background:#25D366; color:#fff; } .chat-viber{ background:#7360F2; color:#fff; } .chat-telegram{ background:#27A7E7; color:#fff; }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#hero" class="brand"><img src="assets/logo_ehmaistore.png" alt="Ех, Майсторе лого" onerror="this.onerror=null;this.src='assets/logo.png';"><span>Ех, Майсторе</span></a>
+      <nav><button class="theme-toggle" id="themeToggle" aria-label="Превключи тема">🌞/🌙</button>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Преди/След</a>
+        <a href="#projects">Проекти</a>
+        <a href="#reviews">Ревюта</a>
+        <a href="#about">За нас</a>
+        <a href="#contact" class="cta">Контакт</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-inner container">
+      <h1>Ех, Майсторе — Вентилируеми фасади и дограма</h1>
+      <p>Вентилируеми фасади (еталбонд) и дограма с RAL монтаж. Проектиране • Изработка • Монтаж. Пример: фасадата на стадион „Ботев“.</p>
+      <div class="actions">
+        <a href="#contact" class="btn primary">Безплатен оглед</a>
+        <a href="#services" class="btn ghost">Виж услугите</a>
+      </div>
+      <div class="rating">⭐ 4,9/5 на база 300+ ревюта</div>
+      <ul class="usp">
+        <li>Гаранция 5+ години</li>
+        <li>RAL монтаж — без компромис</li>
+        <li>Бързи срокове</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="assets/img/gallery_1.jpg" alt="Вентилируема фасада — преди и след" / onerror="this.onerror=null;this.src='assets/logo.png';">
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>🛠 Услуги</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/icons/hammer.png" alt="Фасади" onerror="this.onerror=null;this.src='assets/logo.png';">
+          <h3>Вентилируеми фасади (еталбонд)</h3>
+          <ul class="list">
+            <li>Проектиране, изработка и монтаж</li>
+            <li>Слоеве: топлоизолация, шумоизолация, хидроизолационна мембрана</li>
+            <li>Стандартни панели 118.6 × 100 см</li>
+            <li>Видео‑доказателство: фасадата на стадион „Ботев“</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="assets/icons/window.png" alt="Дограма" onerror="this.onerror=null;this.src='assets/logo.png';">
+          <h3>Дограма (алуминиева &amp; PVC)</h3>
+          <ul class="list">
+            <li>Професионален RAL монтаж</li>
+            <li>Монтаж с котви (без пробиване на профила)</li>
+            <li>Хидроизолационни и паропропускливи ленти</li>
+            <li>Чисто, прецизно, дълготрайно изпълнение</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section alt">
+    <div class="container">
+      <h2>📸 Преди / След</h2>
+      <p class="muted">Хората са визуални — вижте реални трансформации от наши обекти.</p>
+      <div class="ba" id="ba-stairs">
+        <div class="ba__wrap">
+          <img src="assets/img/stairs_after.jpg" alt="След стълбище" class="ba__after" onerror="this.onerror=null;this.src='assets/logo.png';">
+          <img src="assets/img/stairs_before.jpg" alt="Преди стълбище" class="ba__before" onerror="this.onerror=null;this.src='assets/logo.png';">
+          <div class="ba__handle">
+            <div class="ba__divider"></div>
+          </div>
+          <input type="range" class="ba__input" min="0" max="100" value="50" aria-label="Плъзгач преди/след">
+          <div class="ba__labels">
+            <span class="ba__badge">Преди</span>
+            <span class="ba__badge">След</span>
+          </div>
+        </div>
+      </div>
+
+      <style>
+        /* optional: center this block spacing */
+        #ba-stairs{margin:18px 0 8px}
+      </style>
+    
+      <div class="grid">
+        <img src="assets/img/gallery_1.jpg" alt="Преди/След 1" onerror="this.onerror=null;this.src='assets/logo.png';">
+        <img src="assets/img/gallery_2.jpg" alt="Преди/След 2" onerror="this.onerror=null;this.src='assets/logo.png';">
+        <img src="assets/img/gallery_3.jpg" alt="Преди/След 3" onerror="this.onerror=null;this.src='assets/logo.png';">
+        <img src="assets/img/gallery_4.jpg" alt="Преди/След 4" onerror="this.onerror=null;this.src='assets/logo.png';">
+        <img src="assets/img/gallery_5.jpg" alt="Преди/След 5" onerror="this.onerror=null;this.src='assets/logo.png';">
+        <img src="assets/img/gallery_6.jpg" alt="Преди/След 6" onerror="this.onerror=null;this.src='assets/logo.png';">
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>🏗 Проекти</h2>
+      <div class="projects">
+        <article>
+          <h3>Стадион „Ботев“, Пловдив — фасада</h3>
+          <p>Вентилируема фасада с алуминиев композит (еталбонд), интегрирани изолационни слоеве и скрита носеща конструкция.</p>
+        </article>
+        <article>
+          <h3>Жилищна кооперация — дограма с RAL монтаж</h3>
+          <p>Алуминиева дограма с паропропускливи ленти, монтаж с котви и перфектно уплътнение.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section alt">
+    <div class="container">
+      <h2>⭐ Ревюта</h2>
+      <div class="reviews">
+        <blockquote>„Превърнаха къщата ни в дворец. Чисто, навреме и без изненади.“ <span>— семейство Иванови</span></blockquote>
+        <blockquote>„След 3 оферти избрахме тях заради RAL монтажа. Струваше си.“ <span>— Георги П.</span></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>👷 За нас</h2>
+      <p>Екип от майстори с 10+ години опит. Работим по европейски стандарти и държим на детайла — от проекта до последния винт.</p>
+      <ul class="badges">
+        <li>Гаранция за качество</li>
+        <li>Писмена оферта до 48 ч.</li>
+        <li>Работа с договор и срок</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>📞 Контакт и оглед</h2>
+      <p class="muted">Обслужваме Пловдив, Пазарджик, Пещера и региона. Пишете ни в чата или звъннете директно.</p>
+      <div class="contact-cards">
+        <a class="contact-card" href="tel:+359888888888"><img src="assets/icons/phone.png" alt="" onerror="this.onerror=null;this.src='assets/logo.png';"> +359 88 888 8888</a>
+        <a class="contact-card" href="https://wa.me/359888888888" target="_blank"><img src="assets/icons/whatsapp.png" alt="" onerror="this.onerror=null;this.src='assets/logo.png';"> WhatsApp</a>
+        <a class="contact-card" href="https://t.me/ehmaistore" target="_blank"><img src="assets/icons/telegram.png" alt="" onerror="this.onerror=null;this.src='assets/logo.png';"> Telegram</a>
+        <a class="contact-card" href="mailto:office@ehmaistore.bg"><img src="assets/icons/mail.png" alt="" onerror="this.onerror=null;this.src='assets/logo.png';"> office@ehmaistore.bg</a>
+      </div>
+
+      <form id="quote-form" class="form" action="https://formspree.io/f/xyyylobo" method="POST">
+        <div class="row">
+          <label>Име<input required name="name" placeholder="Име и фамилия"></label>
+          <label>Телефон<input required name="phone" placeholder="+359 ..."></label>
+        </div>
+        <label>Адрес/обект<input name="address" placeholder="град, адрес"></label>
+        <label>Описание на обекта<textarea name="message" rows="4" placeholder="Кратко описание на проекта"></textarea></label>
+        <button class="btn primary" type="submit">Искам оглед и оферта</button>
+        <p class="form-note">С изпращането се съгласявате с <a href="#privacy">Политика за поверителност</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="legal">
+        <small>© <span id="year"></span> Ех, Майсторе — Influen AI LTD, BG208211058</small>
+        <small><a id="privacy" href="#">Политика за поверителност</a></small>
+      </div>
+      <div class="addr">
+        <img src="assets/icons/location.png" alt="" onerror="this.onerror=null;this.src='assets/logo.png';"> ул. „Симон Налбант“ 46, 4550 Пещера
+      </div>
+    </div>
+  <section id="gallery" class="gallery">
+<h2>Галерия</h2>
+<div class="gallery-grid">
+<figure><img loading="lazy" src="assets/logo_ehmaistore.png" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/design_reference.png" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_1.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_2.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_3.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_4.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_5.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/gallery_6.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/stairs_before.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+<figure><img loading="lazy" src="assets/img/stairs_after.jpg" alt="Проект" onerror="this.onerror=null;this.src='assets/logo.png';"></figure>
+</div>
+</section>
+
+</footer>
+
+<script>
+(function(){
+  // THEME TOGGLE – запазва се в localStorage
+  try{
+    var root=document.documentElement;
+    var btn=document.getElementById('themeToggle');
+    var saved=localStorage.getItem('eh-theme');
+    if(saved){ root.setAttribute('data-theme', saved); }
+    if(btn){
+      btn.addEventListener('click', function(){
+        var cur=root.getAttribute('data-theme')==='dark'?'light':'dark';
+        root.setAttribute('data-theme', cur);
+        localStorage.setItem('eh-theme', cur);
+      });
+    }
+  }catch(e){}
+
+  // BEFORE/AFTER – работи за елемент с class="before-after"
+  function initBA(wrap){
+    var range = wrap.querySelector('input.ba-slider');
+    var top = wrap.querySelector('.ba-top');
+    var handle = wrap.querySelector('.ba-handle');
+    function set(v){
+      var pc = (parseFloat(v)||50);
+      top.style.clipPath = 'inset(0 '+(100-pc)+'% 0 0)';
+      handle.style.left = pc+'%';
+    }
+    if(!range){ 
+      // ако няма, създаваме
+      range = document.createElement('input');
+      range.type='range'; range.min=0; range.max=100; range.value=50; range.className='ba-slider';
+      wrap.appendChild(range);
+    }
+    if(!handle){ handle=document.createElement('div'); handle.className='ba-handle'; wrap.appendChild(handle); }
+    set(range.value);
+    range.addEventListener('input', function(){ set(this.value); });
+    window.addEventListener('resize', function(){ set(range.value); });
+  }
+
+  document.querySelectorAll('.before-after').forEach(initBA);
+
+  // Контакт бутони (ако липсват – добавяме)
+  var phone = '+359892301873';
+  var tg = 'ehmaistore';
+  function ensureChatCTA(){
+    var anchor = document.getElementById('viz') || document.body;
+    if(!document.querySelector('.chat-buttons')){
+      var c = document.createElement('div');
+      c.className='chat-buttons';
+      c.innerHTML = '<a class="chat-wapp" href="https://wa.me/359892301873" target="_blank" rel="noopener">WhatsApp</a>\
+                     <a class="chat-viber" href="viber://chat?number=%2B359892301873">Viber</a>\
+                     <a class="chat-telegram" href="https://t.me/ehmaistore" target="_blank" rel="noopener">Telegram</a>';
+      anchor.appendChild(c);
+    }
+  }
+  ensureChatCTA();
+
+  // Смяна на href в контакти ако вече има бутон/линк
+  document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.href='tel:+359892301873');
+  document.querySelectorAll('a[href*="wa.me"]').forEach(a=>a.href='https://wa.me/359892301873');
+  document.querySelectorAll('a[href*="viber://"]').forEach(a=>a.href='viber://chat?number=%2B359892301873');
+  document.querySelectorAll('a[href*="t.me"]').forEach(a=>a.href='https://t.me/ehmaistore');
+})();
+</script>
+
+</body>
+</html>
